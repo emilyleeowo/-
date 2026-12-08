@@ -1,4 +1,1 @@
-pip install -r requirements.txt
-streamlit run gift_wordle.py
 streamlit>=1.40
-pypinyin
